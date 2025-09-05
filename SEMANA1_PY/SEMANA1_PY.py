@@ -4,4 +4,7 @@ def ejer1():
 
     print(f"\n{nombre}, bienvenido al curso de fundamentos de algoritmos de {carrera}")
 
-ejer1()
+def ejer2():
+    print ("\"Josue\"")
+
+ejer2()
